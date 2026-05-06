@@ -1,0 +1,82 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+}
+.div-ob{
+    padding-top: 130px;
+    justify-content: center;
+    text-align: center;
+    font-size: 30px;
+}
+.r1{
+    margin-top: 150px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 200px;
+    font-size: 20px;
+}
+.r2{
+    margin-top: 150px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 200px;
+    font-size: 20px;
+}
+p{
+    color: #556987;
+}
+
+.formt{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    margin-top: ;
+    
+}
+.gt{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+}
+.form1{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap: 800px;
+}
+.kf{
+    font-size: 20px;
+}
+form{
+    margin-top: 100px;
+    width: 80%;
+    height: 200px;
+    background-color: #212834;
+ 
+}
+.bt{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.bt-1 button{
+    padding: 15px 40px;
+    border: none;
+    border-radius: 5px;
+    background-color: #22C55E;
+    color: white;
+}
+.bt-2 button{
+    padding: 15px 40px;
+    border: none;
+    border-radius: 5px;
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+}
